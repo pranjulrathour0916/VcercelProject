@@ -26,3 +26,5 @@ app.use("/api/webhook", webhookRoutes)
 app.get("/", (req, res) => {
   res.send("Server is running");
 });
+
+module.exports = app

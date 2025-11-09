@@ -1,11 +1,11 @@
-const  mongoose  = require("mongoose");
-require('dotenv').config()
+// const  mongoose  = require("mongoose");
+// require('dotenv').config()
 
-const mongoURI = process.env.mongoURI
+// const mongoURI = process.env.mongoURI
 
-async function connectToMongo() {
-    await mongoose.connect(mongoURI)
-    console.log("Connected to mongo")
-}
+// async function connectToMongo() {
+//     await mongoose.connect(mongoURI)
+//     console.log("Connected to mongo")
+// }
 
-module.exports = connectToMongo;
+// module.exports = app;
